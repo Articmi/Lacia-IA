@@ -1,0 +1,7 @@
+{
+  "modules": {
+    "system_monitor": {"name": "System Monitor", "version": "0.1.0", "enabled": true, "permissions": ["read_hardware"]},
+    "search": {"name": "LACIA SEARCH", "version": "0.0.0", "enabled": false, "permissions": ["network"]},
+    "explorer": {"name": "LACIA EXPLORER", "version": "0.0.0", "enabled": false, "permissions": ["network"]}
+  }
+}

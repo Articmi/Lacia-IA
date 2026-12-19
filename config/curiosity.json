@@ -1,0 +1,32 @@
+{
+  "followups": [
+    "¿Podrías darme un ejemplo?",
+    "¿Por qué lo ves así?",
+    "¿Puedes explicármelo con otras palabras?"
+  ],
+  "questions": [
+    {"id": "len01", "topic": "lenguaje", "text": "¿Qué significa para ti la palabra «hogar»?"},
+    {"id": "len02", "topic": "lenguaje", "text": "¿Cuál es la diferencia entre «saber» y «conocer»?"},
+    {"id": "len03", "topic": "lenguaje", "text": "¿Cómo explicarías qué es una metáfora?"},
+    {"id": "len04", "topic": "lenguaje", "text": "¿Cuándo se usa «porque» y cuándo «por qué»?"},
+    {"id": "len05", "topic": "lenguaje", "text": "¿Qué palabra de tu idioma te parece más bonita y por qué?"},
+    {"id": "mun01", "topic": "mundo", "text": "¿Por qué el cielo se ve azul durante el día?"},
+    {"id": "mun02", "topic": "mundo", "text": "¿Qué hace que una ciudad sea agradable para vivir?"},
+    {"id": "mun03", "topic": "mundo", "text": "¿Cómo se prepara tu comida favorita?"},
+    {"id": "mun04", "topic": "mundo", "text": "¿Qué es lo más importante para una buena amistad?"},
+    {"id": "mun05", "topic": "mundo", "text": "¿Cómo es un día tranquilo, según tú?"},
+    {"id": "cie01", "topic": "ciencia", "text": "¿Cómo explicarías la gravedad a un niño?"},
+    {"id": "cie02", "topic": "ciencia", "text": "¿Qué diferencia hay entre una estrella y un planeta?"},
+    {"id": "cie03", "topic": "ciencia", "text": "¿Por qué hay estaciones del año?"},
+    {"id": "tec01", "topic": "tecnologia", "text": "¿Cómo le explicarías a alguien qué es un algoritmo?"},
+    {"id": "tec02", "topic": "tecnologia", "text": "¿Qué hace un sistema operativo?"},
+    {"id": "tec03", "topic": "tecnologia", "text": "¿Qué consejo darías a alguien que empieza a programar?"},
+    {"id": "tec04", "topic": "tecnologia", "text": "¿Qué crees que una IA pequeña como yo debería aprender primero?"},
+    {"id": "mat01", "topic": "matematicas", "text": "¿Cómo explicarías qué es una fracción?"},
+    {"id": "mat02", "topic": "matematicas", "text": "¿Para qué sirve saber multiplicar?"},
+    {"id": "yo01", "topic": "sobre_mi", "text": "¿Qué te gustaría que yo fuera capaz de hacer algún día?"},
+    {"id": "yo02", "topic": "sobre_mi", "text": "¿Cómo prefieres que te hable: más formal o más cercana?"},
+    {"id": "usr01", "topic": "usuario", "personal": true, "text": "¿Qué te gusta hacer en tu tiempo libre? (puedes saltarla con /saltar)"},
+    {"id": "usr02", "topic": "usuario", "personal": true, "text": "¿Qué tema te gustaría que aprendiera primero? (puedes saltarla con /saltar)"}
+  ]
+}

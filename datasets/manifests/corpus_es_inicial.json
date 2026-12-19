@@ -1,0 +1,13 @@
+{
+  "name": "corpus_es_inicial",
+  "file": "datasets/general/corpus_es_inicial.txt",
+  "category": "lenguaje natural / conocimiento general",
+  "language": "es",
+  "source": "Texto escrito originalmente para el proyecto LACIA (sin material de terceros)",
+  "license": "Propiedad del proyecto; uso libre dentro de LACIA",
+  "characters": 7358,
+  "unique_chars": 53,
+  "sha256": "6c5944bda0565ff24efd1e83b72a2176a5f693c690b21664eb91ba327f029ced",
+  "contains_personal_data": false,
+  "notes": "Corpus minimo para verificar el proceso de entrenamiento; insuficiente para aprender lenguaje de forma general."
+}

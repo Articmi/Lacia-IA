@@ -1,0 +1,26 @@
+{
+  "name": "corpus_fase4",
+  "file": "datasets/processed/corpus_fase4.txt",
+  "category": "corpus preparado para preentrenamiento",
+  "language": "es",
+  "source": "Fuentes locales del proyecto LACIA",
+  "license": "Segun la licencia de cada fuente",
+  "characters": 2135482,
+  "unique_chars": 365,
+  "sha256": "af59ef65d0cdbe53ccc629a95abbe35070f96443e9439f88754eb1379d1777ea",
+  "contains_personal_data": false,
+  "provenance": [
+    {
+      "file": "datasets/general/corpus_es_inicial.txt",
+      "sha256": "6c5944bda0565ff24efd1e83b72a2176a5f693c690b21664eb91ba327f029ced",
+      "characters": 7358,
+      "language": "es"
+    },
+    {
+      "file": "datasets/general/wikipedia_es_muestra.txt",
+      "sha256": "c784a649cf3b9a98e1156039c8aeb0e181f3a404a61c14d8e90453bc106a4aa6",
+      "characters": 2128123,
+      "language": "es"
+    }
+  ]
+}

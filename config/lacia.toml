@@ -1,0 +1,26 @@
+[app]
+name = "LACIA AI"
+version = "0.5.6"
+stage = "Neural Core - Fase 5 (personalidad y conversacion)"
+language = "es"
+
+[paths]
+logs = "logs"
+data = "data"
+models = "models"
+backups = "backups"
+
+[runtime]
+# "auto" = elegir perfil segun la RAM detectada (ligero | equilibrado | avanzado)
+profile = "auto"
+
+[conversation]
+# Modelo seleccionado para generacion neural experimental.
+checkpoint = "models/checkpoints/fase5_v3/ckpt_0000120.npz"
+enabled = true
+neural_fallback = false
+max_turns = 4
+max_new = 80
+temperature = 0.7
+top_k = 30
+top_p = 0.9

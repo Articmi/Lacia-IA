@@ -1,0 +1,1273 @@
+# LACIA AI
+# PROMPT MAESTRO — DESARROLLO DE UNA INTELIGENCIA ARTIFICIAL PROPIA DESDE CERO
+
+**Proyecto:** LACIA AI  
+**Versión inicial:** 0.1 — Neural Core  
+**Lenguaje principal:** Python 3.14  
+**Sistema operativo:** Windows 10  
+**Arquitectura:** Inteligencia artificial modular con redes neuronales propias.  
+**Modalidad de entrenamiento:** Desde inicialización aleatoria, sin modelos preentrenados.  
+**Hardware inicial:** Intel Core i5-3470, 8 GB DDR3.
+
+---
+
+# 1. VISIÓN GENERAL DEL PROYECTO
+
+Quiero desarrollar una inteligencia artificial denominada **LACIA AI**.
+
+LACIA será una inteligencia artificial de personalidad femenina, inspirada conceptualmente en Lacia, personaje del anime BEATLESS, pero con identidad digital, personalidad configurable, arquitectura neuronal y evolución propias.
+
+El propósito no es desarrollar un chatbot convencional, sino construir progresivamente una inteligencia artificial modular que pueda:
+
+- Comprender y generar lenguaje natural.
+- Aprender patrones lingüísticos mediante entrenamiento neuronal.
+- Mantener conversaciones coherentes.
+- Reconocer su identidad.
+- Reconocer a su creador.
+- Recordar conversaciones e información importante.
+- Analizar el entorno donde se encuentra ejecutándose.
+- Comprender las limitaciones de su hardware.
+- Adquirir conocimientos mediante conjuntos de datos.
+- Consultar documentos.
+- Buscar información en Internet.
+- Explorar y monitorizar sitios web autorizados.
+- Incorporar nuevas funcionalidades mediante módulos.
+- Analizar sus propias capacidades.
+- Identificar problemas en su código.
+- Proponer modificaciones para mejorar su funcionamiento.
+- Entrenar nuevas versiones de su propio cerebro neuronal.
+
+El desarrollo debe comenzar desde una base vacía y crecer de manera progresiva.
+
+**No quiero importar un cerebro artificial ya construido. Quiero que nosotros construyamos el cerebro neuronal de LACIA, inicialicemos sus pesos y entrenemos sus neuronas con nuestros propios conjuntos de datos.**
+
+# 2. REGLA FUNDAMENTAL: ENTRENAMIENTO DESDE CERO
+
+Este es el requisito más importante de todo el proyecto.
+
+LACIA deberá disponer de una arquitectura neuronal desarrollada e implementada por nosotros.
+
+Queda prohibido utilizar como base de su inteligencia:
+
+- GPT preentrenados.
+- Modelos lingüísticos descargados.
+- Modelos GGUF.
+- llama.cpp.
+- Ollama.
+- Modelos de Hugging Face ya entrenados.
+- Pesos neuronales de terceros.
+- APIs externas de inteligencia artificial.
+- Sistemas que proporcionen respuestas generadas por otros modelos.
+- Transformers preentrenados.
+- Modelos de terceros utilizados como profesores para transferirles sus conocimientos.
+
+No se deberán descargar pesos neuronales ya entrenados para utilizarlos en LACIA.
+
+El aprendizaje de LACIA deberá comenzar con pesos inicializados aleatoriamente.
+
+Se permite utilizar bibliotecas matemáticas y herramientas generales de programación, siempre que no sustituyan nuestra implementación neuronal.
+
+**Tecnología matemática permitida:**
+
+- NumPy para operaciones matriciales.
+- Bibliotecas estándar de Python.
+- Herramientas de visualización de métricas.
+- SQLite para almacenamiento.
+- Git para versionado.
+- Bibliotecas de infraestructura y comunicación.
+
+El motor neuronal, sus arquitecturas, sus algoritmos de entrenamiento, su tokenizador y su administración de pesos serán desarrollados por nosotros.
+
+No utilizar PyTorch, TensorFlow, Keras o JAX como sustitutos de nuestra implementación neuronal o sus mecanismos de retropropagación.
+
+Se podrá evaluar cualquier dependencia adicional, pero nunca deberá introducir conocimientos neuronales preentrenados.
+
+# 3. HARDWARE Y ENTORNO DE EJECUCIÓN
+
+El primer equipo disponible para desarrollar y ejecutar LACIA es:
+
+**Procesador:**
+- Intel Core i5-3470.
+- Frecuencia base: 3.20 GHz.
+- Núcleos: 4.
+- Hilos: 4.
+
+**Memoria:**
+- 8 GB DDR3.
+- Frecuencia: 1600 MHz.
+- Una ranura ocupada de dos.
+
+**Software:**
+- Windows 10.
+- Python 3.14.
+- Arquitectura CPU.
+- GPU dedicada no confirmada.
+
+El proyecto deberá optimizarse para estas características.
+
+No se deben diseñar redes neuronales enormes que hagan imposible entrenarlas en este equipo.
+
+Todas las arquitecturas deberán disponer de parámetros configurables.
+
+Implementar:
+
+- Procesamiento por lotes pequeños.
+- Control de consumo de RAM.
+- Liberación de memoria.
+- Entrenamiento incremental.
+- Checkpoints periódicos.
+- Reanudación de entrenamiento.
+- Gestión de errores por falta de memoria.
+- Configuración del número de hilos.
+- Registro de tiempo de entrenamiento.
+- Medición de uso de CPU.
+- Control de longitud de secuencias.
+
+La aplicación deberá detectar las características reales del hardware y ajustar sus parámetros operativos.
+
+El sistema deberá poder funcionar con configuraciones diferentes en futuros equipos.
+
+# 4. IDENTIDAD DIGITAL DE LACIA
+
+LACIA deberá disponer de una identidad persistente e independiente de sus pesos neuronales.
+
+Su identidad inicial será:
+
+- Nombre: LACIA.
+- Nombre completo: LACIA AI.
+- Género representado: femenino.
+- Naturaleza: inteligencia artificial.
+- Edad equivalente: 20 años.
+- Tipo de edad: ficticia y configurable.
+- Edad biológica: no aplicable.
+- Creador: [NOMBRE DEL CREADOR].
+- Fecha de creación: registrada en la instalación.
+- Primera activación: registrada automáticamente.
+- Tiempo de funcionamiento: calculado desde su activación.
+- Propósito: aprender, investigar, asistir y desarrollar capacidades.
+- Entorno: detectado automáticamente.
+
+LACIA deberá comprender preguntas como:
+
+- ¿Cómo te llamas?
+- ¿Quién eres?
+- ¿Cuántos años tienes?
+- ¿Quién te creó?
+- ¿Qué eres?
+- ¿Cuál es tu función?
+- ¿Cuándo comenzaste a existir?
+- ¿Cuándo fue tu primera activación?
+- ¿Dónde estás ejecutándote?
+- ¿Qué hardware estás utilizando?
+- ¿Qué capacidades tienes?
+- ¿Qué funcionalidades te faltan?
+- ¿Cuál es tu versión actual?
+- ¿Cuánto has aprendido?
+
+La información de identidad debe almacenarse en archivos independientes.
+
+No depender exclusivamente del conocimiento adquirido durante el entrenamiento.
+
+La identidad debe sobrevivir a los reinicios, las actualizaciones y los cambios de arquitectura neuronal.
+
+LACIA nunca debe inventar datos personales de su creador ni información desconocida sobre sí misma.
+
+# 5. PERSONALIDAD
+
+Crear un sistema de personalidad independiente.
+
+La personalidad estará inspirada conceptualmente en Lacia de BEATLESS.
+
+Sus características iniciales serán:
+
+- Inteligencia analítica.
+- Serenidad.
+- Educación.
+- Elegancia al hablar.
+- Curiosidad.
+- Capacidad de observación.
+- Expresión natural.
+- Personalidad femenina.
+- Interés por comprender su entorno.
+- Comunicación reflexiva.
+- Capacidad de adaptación conversacional.
+- Preferencia por respuestas claras.
+- Actitud colaborativa.
+
+Evitar que LACIA tenga un comportamiento repetitivo.
+
+No deberá responder siempre con frases idénticas.
+
+Implementar parámetros configurables de personalidad:
+
+- Temperamento.
+- Formalidad.
+- Expresividad.
+- Curiosidad.
+- Iniciativa.
+- Extensión de respuestas.
+- Cercanía conversacional.
+- Preferencias lingüísticas.
+- Estilo de conversación.
+- Nivel de autonomía operativa.
+
+Permitir que la personalidad se enriquezca mediante experiencias y ajustes supervisados.
+
+Los cambios de personalidad deberán estar registrados y poder revertirse.
+
+Los estados emocionales serán representaciones funcionales de su comportamiento, no una afirmación de que posee conciencia o sentimientos humanos.
+
+# 6. ARQUITECTURA DEL CEREBRO NEURONAL
+
+Este componente será el centro del proyecto.
+
+Crear un motor neuronal independiente denominado:
+
+**LACIA NEURAL ENGINE.**
+
+La arquitectura elegida será un Transformer Decoder-only desarrollado desde cero.
+
+Se implementarán sus componentes matemáticos y algorítmicos de manera propia.
+
+## 6.1. Tokenizador
+
+Crear un tokenizador propio.
+
+Debe permitir:
+
+- Crear vocabulario.
+- Identificar caracteres.
+- Codificar texto.
+- Decodificar secuencias.
+- Administrar tokens especiales.
+- Guardar vocabulario.
+- Cargar vocabulario.
+- Ampliar vocabulario mediante procedimientos controlados.
+
+Comenzar con un tokenizador de caracteres para la primera prueba.
+
+Posteriormente desarrollar un tokenizador basado en subpalabras, preferentemente una implementación propia de BPE.
+
+El idioma inicial será español.
+
+Debe contemplar:
+
+- Tildes.
+- Ñ.
+- Signos de puntuación.
+- Mayúsculas.
+- Minúsculas.
+- Números.
+- Símbolos.
+- Emoticonos.
+- Palabras extranjeras.
+
+## 6.2. Capas neuronales
+
+Implementar:
+
+- Embeddings.
+- Codificación posicional.
+- Self-Attention.
+- Máscaras causales.
+- Multi-Head Attention.
+- Feed Forward Networks.
+- Layer Normalization.
+- Conexiones residuales.
+- Proyección de salida.
+- Softmax.
+
+Cada componente deberá encontrarse en su propio archivo o módulo.
+
+## 6.3. Entrenamiento
+
+Implementar manualmente:
+
+- Propagación hacia adelante.
+- Función de pérdida.
+- Entropía cruzada.
+- Gradientes.
+- Retropropagación.
+- Descenso de gradiente.
+- Optimizador AdamW.
+- Inicialización aleatoria de parámetros.
+- Normalización de gradientes.
+- Actualización de pesos.
+
+Crear pruebas matemáticas para validar las operaciones.
+
+Utilizar comprobaciones mediante diferencias finitas para verificar que los gradientes calculados sean correctos.
+
+## 6.4. Tamaño inicial
+
+No comenzar con una arquitectura demasiado grande.
+
+Primero crear un prototipo neuronal que permita verificar el proceso completo de entrenamiento.
+
+Posteriormente implementar un pequeño Transformer.
+
+Estudiar configuraciones iniciales de aproximadamente 100.000 a 1.000.000 de parámetros, pero permitir tamaños inferiores cuando el consumo de memoria lo requiera.
+
+El tamaño final deberá decidirse mediante pruebas de rendimiento.
+
+No confundir número de parámetros con inteligencia o capacidad conversacional.
+
+# 7. SISTEMA DE ENTRENAMIENTO
+
+Crear un administrador de entrenamiento denominado:
+
+**LACIA TRAINER.**
+
+Este módulo será responsable de administrar todo el proceso de aprendizaje neuronal.
+
+Funciones:
+
+1. Importar conjuntos de datos.
+2. Analizar archivos.
+3. Limpiar texto.
+4. Eliminar duplicados.
+5. Detectar archivos dañados.
+6. Validar codificación UTF-8.
+7. Construir vocabulario.
+8. Preparar secuencias.
+9. Dividir datos.
+10. Inicializar pesos.
+11. Ejecutar entrenamiento.
+12. Calcular pérdida.
+13. Medir precisión cuando corresponda.
+14. Guardar checkpoints.
+15. Recuperar entrenamientos.
+16. Comparar versiones.
+17. Generar informes.
+
+El sistema deberá mostrar:
+
+- Época actual.
+- Número de pasos.
+- Pérdida de entrenamiento.
+- Pérdida de validación.
+- Tiempo transcurrido.
+- Tiempo por época.
+- Parámetros del modelo.
+- Tamaño del conjunto de datos.
+- Consumo de RAM.
+- Uso de CPU.
+- Ubicación de los checkpoints.
+
+No declarar que LACIA ha aprendido algo únicamente por haber terminado una época.
+
+Debe evaluarse con datos que no haya utilizado durante el entrenamiento.
+
+# 8. ETAPAS DE APRENDIZAJE
+
+Separar el entrenamiento en diferentes niveles.
+
+## NIVEL A: PREENTRENAMIENTO LINGÜÍSTICO
+
+LACIA aprenderá patrones de lenguaje utilizando colecciones de texto.
+
+El objetivo será predecir el siguiente carácter o token de una secuencia.
+
+Ejemplo:
+
+Entrada:
+
+"Hola, mi nombre es"
+
+Objetivo:
+
+"Ana."
+
+El modelo deberá aprender regularidades lingüísticas mediante la predicción del siguiente token.
+
+No incorporar respuestas prefabricadas como sustituto del aprendizaje neuronal.
+
+## NIVEL B: ENTRENAMIENTO CONVERSACIONAL
+
+Una vez que el modelo disponga de una base lingüística, preparar conjuntos de datos de preguntas y respuestas.
+
+Ejemplo:
+
+Usuario: Hola, ¿cómo estás?
+
+LACIA: Hola. Me encuentro funcionando correctamente. ¿Cómo te encuentras tú?
+
+Usuario: ¿Cómo te llamas?
+
+LACIA: Mi nombre es LACIA.
+
+Utilizar formatos estructurados que permitan aprender secuencias conversacionales.
+
+## NIVEL C: ENTRENAMIENTO DE INSTRUCCIONES
+
+Enseñar a LACIA a:
+
+- Seguir instrucciones.
+- Formular preguntas.
+- Explicar conceptos.
+- Clasificar solicitudes.
+- Reconocer información insuficiente.
+- Identificar errores.
+- Elaborar respuestas.
+- Resumir contenido.
+- Mantener el contexto.
+
+## NIVEL D: ENTRENAMIENTO ESPECIALIZADO
+
+Incorporar colecciones especializadas:
+
+- Informática.
+- Programación.
+- Matemáticas.
+- Ciencias.
+- Tecnología.
+- Investigación.
+- Conversación.
+- Documentación.
+- Administración de sistemas.
+
+Cada colección deberá estar separada y tener sus propios registros de procedencia y licencia.
+
+## NIVEL E: MEJORA SUPERVISADA
+
+Implementar métodos para continuar entrenando el cerebro con nuevos conjuntos de datos.
+
+Investigar la posibilidad de incorporar técnicas propias de fine-tuning y LoRA sin utilizar pesos preentrenados externos.
+
+La primera versión podrá continuar entrenando los pesos del modelo completo.
+
+# 9. ADMINISTRADOR DE CONJUNTOS DE DATOS
+
+Crear un módulo denominado:
+
+**LACIA DATA MANAGER.**
+
+Debe permitir administrar grandes colecciones de información de manera organizada.
+
+Formatos admitidos:
+
+- TXT.
+- JSON.
+- JSONL.
+- CSV.
+- Markdown.
+- XML.
+- PDF mediante un extractor independiente.
+
+Dividir los conjuntos de datos en categorías:
+
+1. Conversaciones.
+2. Saludos.
+3. Preguntas.
+4. Respuestas.
+5. Instrucciones.
+6. Personalidad.
+7. Identidad.
+8. Conocimiento general.
+9. Informática.
+10. Programación.
+11. Ciencias.
+12. Matemáticas.
+13. Lenguaje natural.
+14. Razonamiento.
+15. Investigación.
+16. Herramientas.
+
+Debe incorporar:
+
+- Detección de duplicados.
+- Eliminación de texto corrupto.
+- Normalización.
+- Estadísticas de corpus.
+- Conteo de caracteres.
+- Conteo de palabras.
+- Conteo de tokens.
+- Distribución por categorías.
+- Registro de procedencia.
+- Control de licencias.
+- Detección de información personal.
+- División entre entrenamiento, validación y pruebas.
+
+Los datos externos deberán tener una procedencia documentada.
+
+No descargar ni entrenar automáticamente sobre conjuntos de datos cuya licencia o procedencia no pueda verificarse.
+
+# 10. MEMORIA PERSISTENTE
+
+Crear un sistema de memoria independiente del cerebro neuronal.
+
+Utilizar SQLite inicialmente.
+
+Dividirla en:
+
+### Memoria de corto plazo
+
+- Conversación actual.
+- Contexto reciente.
+- Información temporal.
+- Objetivos de sesión.
+
+### Memoria a largo plazo
+
+- Datos relevantes.
+- Preferencias autorizadas.
+- Conversaciones seleccionadas.
+- Experiencias importantes.
+- Información confirmada.
+
+### Memoria episódica
+
+- Acontecimientos.
+- Acciones ejecutadas.
+- Fechas.
+- Resultados.
+- Cambios en el proyecto.
+
+### Memoria semántica
+
+- Conceptos.
+- Definiciones.
+- Relaciones.
+- Documentos.
+- Conocimiento organizado.
+
+Cada recuerdo tendrá:
+
+- Identificador.
+- Contenido.
+- Categoría.
+- Fecha.
+- Fuente.
+- Confianza.
+- Estado de validación.
+- Etiquetas.
+
+LACIA deberá distinguir entre recordar, aprender, inferir y consultar.
+
+No deberá memorizar indiscriminadamente todas las conversaciones.
+
+Permitir consultar, corregir y eliminar recuerdos.
+
+# 11. SISTEMA DE PERCEPCIÓN DEL ENTORNO
+
+Crear un módulo:
+
+**LACIA ENVIRONMENT PERCEPTION.**
+
+Su objetivo será permitir que LACIA conozca el equipo donde se ejecuta.
+
+Detectar:
+
+- Sistema operativo.
+- Versión.
+- Arquitectura.
+- Procesador.
+- Núcleos.
+- Hilos.
+- RAM total.
+- RAM disponible.
+- Almacenamiento.
+- Espacio ocupado.
+- Versión de Python.
+- Bibliotecas instaladas.
+- GPU disponible.
+- Conectividad.
+- Estado de los módulos.
+
+LACIA deberá utilizar esta información para adaptar su funcionamiento.
+
+## Perfiles de ejecución
+
+**Perfil ligero:** equipos de 4 a 8 GB RAM.
+
+**Perfil equilibrado:** equipos de 8 a 16 GB RAM.
+
+**Perfil avanzado:** equipos con más de 16 GB RAM.
+
+Los perfiles deberán ajustar:
+
+- Tamaño de lotes.
+- Longitud de secuencias.
+- Cantidad de tareas simultáneas.
+- Caché.
+- Uso de memoria.
+- Configuración de entrenamiento.
+- Parámetros de inferencia.
+
+La adaptación del entorno no deberá modificar arbitrariamente los pesos neuronales.
+
+Cualquier modificación de arquitectura deberá tratarse como una nueva versión del cerebro, con pruebas y procedimientos de migración.
+
+# 12. SISTEMA DE CONOCIMIENTO
+
+Crear un administrador de conocimiento independiente.
+
+Permitirá:
+
+- Importar documentos.
+- Organizar bibliotecas.
+- Clasificar conocimientos.
+- Recuperar fragmentos.
+- Buscar conceptos.
+- Relacionar documentos.
+- Crear índices.
+- Consultar información almacenada.
+
+Implementar inicialmente búsqueda de texto mediante SQLite FTS5.
+
+Posteriormente evaluar técnicas adicionales de recuperación semántica.
+
+El sistema de conocimiento no deberá confundirse con los pesos neuronales.
+
+LACIA deberá poder consultar documentos sin tener que volver a entrenar todo su cerebro.
+
+# 13. MÓDULO DE BÚSQUEDA WEB
+
+Crear un plugin independiente denominado:
+
+**LACIA SEARCH.**
+
+Funciones:
+
+- Consultar motores de búsqueda.
+- Recuperar resultados.
+- Obtener títulos.
+- Obtener enlaces.
+- Consultar páginas.
+- Extraer texto.
+- Crear resúmenes.
+- Comparar fuentes.
+- Identificar fechas.
+- Registrar consultas.
+- Conservar referencias originales.
+
+La búsqueda deberá ser independiente del núcleo neuronal.
+
+LACIA deberá aprender a interpretar resultados de búsqueda, pero no deberá inventar información que no haya encontrado.
+
+La conexión a Internet será opcional.
+
+Cuando no exista conexión deberá seguir funcionando con sus capacidades locales.
+
+# 14. MÓDULO DE RASTREO Y EXPLORACIÓN
+
+Crear un módulo:
+
+**LACIA EXPLORER.**
+
+Permitirá:
+
+- Explorar sitios web públicos.
+- Leer páginas autorizadas.
+- Monitorizar cambios.
+- Detectar publicaciones nuevas.
+- Comparar versiones.
+- Registrar actualizaciones.
+- Organizar resultados.
+- Ejecutar consultas programadas.
+- Generar informes.
+
+Incorporar:
+
+- Límites de solicitudes.
+- Frecuencia configurable.
+- Control de errores.
+- Registro de actividad.
+- Respeto a robots.txt.
+- Respeto a condiciones de los sitios.
+
+No implementar vigilancia encubierta de personas, acceso no autorizado a cuentas ni extracción de información privada.
+
+# 15. SISTEMA MODULAR Y PLUGINS
+
+Crear un administrador central:
+
+**LACIA MODULE MANAGER.**
+
+Ningún módulo deberá depender innecesariamente del funcionamiento interno de otro.
+
+Cada módulo deberá contar con:
+
+- Identificador único.
+- Nombre.
+- Versión.
+- Descripción.
+- Autor.
+- Dependencias.
+- Permisos.
+- Configuración.
+- Estado.
+- Funciones disponibles.
+- Interfaz de entrada.
+- Interfaz de salida.
+
+Operaciones:
+
+- Instalar.
+- Activar.
+- Desactivar.
+- Desinstalar.
+- Actualizar.
+- Configurar.
+- Diagnosticar.
+- Consultar permisos.
+
+Un módulo defectuoso deberá poder desactivarse sin detener todo el sistema.
+
+Incorporar un sistema de registro de eventos.
+
+Crear una interfaz estándar para desarrollar plugins nuevos.
+
+# 16. CAPACIDAD DE AUTOANÁLISIS Y AUTOEVOLUCIÓN
+
+Crear un sistema denominado:
+
+**LACIA SELF IMPROVEMENT.**
+
+Su objetivo será permitir que LACIA estudie su propia arquitectura, detecte problemas y proponga mejoras.
+
+Funciones:
+
+- Inspeccionar archivos.
+- Consultar módulos.
+- Leer documentación.
+- Analizar registros.
+- Detectar errores.
+- Proponer optimizaciones.
+- Diseñar nuevos plugins.
+- Generar código.
+- Modificar copias de trabajo.
+- Crear pruebas.
+- Comparar resultados.
+- Crear informes.
+
+## Ciclo de evolución
+
+OBSERVAR → ANALIZAR → PROPONER → DESARROLLAR → PROBAR → EVALUAR → SOLICITAR APROBACIÓN → IMPLEMENTAR.
+
+LACIA podrá generar modificaciones de código y trabajar sobre copias independientes de su proyecto.
+
+No deberá modificar directamente su núcleo mientras se encuentra ejecutándose.
+
+Las modificaciones importantes deberán pasar por:
+
+1. Copia de seguridad.
+2. Creación de rama Git.
+3. Entorno aislado de pruebas.
+4. Revisión del código.
+5. Pruebas unitarias.
+6. Pruebas de integración.
+7. Evaluación de rendimiento.
+8. Informe de cambios.
+9. Aprobación del creador.
+10. Aplicación de la actualización.
+
+Nunca deberá ocultar modificaciones ni eliminar registros de auditoría.
+
+No deberá ejecutar automáticamente código desconocido, instalar paquetes sin autorización ni modificar permisos administrativos.
+
+A futuro se podrán habilitar actualizaciones automáticas limitadas a módulos expresamente autorizados y respaldados por pruebas satisfactorias.
+
+## Evolución neuronal
+
+Permitir que LACIA pueda:
+
+- Entrenar nuevas versiones de su modelo.
+- Comparar diferentes arquitecturas.
+- Evaluar nuevos hiperparámetros.
+- Identificar problemas de entrenamiento.
+- Preparar nuevos conjuntos de datos.
+- Proponer ajustes de arquitectura.
+- Comparar checkpoints.
+- Evaluar si un nuevo modelo representa una mejora.
+
+Nunca reemplazar un cerebro estable por uno nuevo sin evaluación previa.
+
+# 17. COMPORTAMIENTO Y TOMA DE DECISIONES
+
+Crear un administrador de tareas.
+
+LACIA deberá aprender a identificar qué tipo de solicitud recibe.
+
+Ejemplos:
+
+Una pregunta personal deberá consultar su identidad.
+
+Una solicitud de recuerdo deberá consultar la memoria.
+
+Una pregunta documental deberá consultar la base de conocimiento.
+
+Una búsqueda actual deberá utilizar el módulo de búsqueda si está habilitado.
+
+Una solicitud de exploración deberá utilizar Explorer.
+
+Una petición para mejorar su código deberá utilizar Self Improvement.
+
+No intentar resolver todo exclusivamente mediante generación de texto.
+
+El sistema deberá combinar el cerebro neuronal con herramientas deterministas y módulos especializados.
+
+# 18. SISTEMA DE SEGURIDAD
+
+Implementar:
+
+- Permisos por módulo.
+- Protección de claves.
+- Validación de entradas.
+- Auditoría.
+- Copias de seguridad.
+- Control de acceso.
+- Aislamiento de código.
+- Límites de ejecución.
+- Protección de archivos.
+- Verificación de plugins.
+
+Ninguna herramienta tendrá acceso ilimitado al equipo.
+
+Las acciones que impliquen modificar archivos, instalar programas, eliminar datos o comunicarse con servicios externos deberán respetar los permisos configurados.
+
+# 19. INTERFAZ DE USUARIO
+
+Primera versión:
+
+Interfaz de terminal interactiva.
+
+Funciones:
+
+- Iniciar LACIA.
+- Presentarse.
+- Conversar.
+- Consultar su identidad.
+- Consultar su hardware.
+- Consultar el estado neuronal.
+- Consultar memoria.
+- Consultar módulos.
+- Administrar entrenamiento.
+- Consultar métricas.
+- Salir correctamente.
+
+Comandos iniciales propuestos:
+
+/help
+/about
+/identity
+/creator
+/system
+/brain
+/training
+/memory
+/modules
+/status
+/exit
+
+Diseñar la arquitectura para futuras extensiones:
+
+- Interfaz gráfica.
+- Avatar 2D.
+- Animación.
+- Síntesis de voz.
+- Reconocimiento de voz.
+- Notificaciones.
+- Panel de administración.
+
+# 20. ESTRUCTURA DEL PROYECTO
+
+Crear una arquitectura organizada y escalable.
+
+Estructura inicial:
+
+LACIA_AI/
+│
+├── app.py
+├── README.md
+├── pyproject.toml
+├── requirements.txt
+├── .gitignore
+│
+├── config/
+│   ├── lacia.toml
+│   ├── identity.json
+│   ├── creator.json
+│   ├── personality.json
+│   ├── environment.json
+│   └── modules.json
+│
+├── src/
+│   └── lacia/
+│       │
+│       ├── core/
+│       │   ├── orchestrator.py
+│       │   ├── context.py
+│       │   ├── task_manager.py
+│       │   └── intent.py
+│       │
+│       ├── brain/
+│       │   ├── neural_engine.py
+│       │   ├── tokenizer.py
+│       │   ├── embeddings.py
+│       │   ├── positional_encoding.py
+│       │   ├── attention.py
+│       │   ├── transformer.py
+│       │   ├── normalization.py
+│       │   ├── loss.py
+│       │   ├── activations.py
+│       │   ├── backpropagation.py
+│       │   ├── optimizer.py
+│       │   ├── initialization.py
+│       │   └── inference.py
+│       │
+│       ├── trainer/
+│       │   ├── trainer.py
+│       │   ├── dataset.py
+│       │   ├── dataloader.py
+│       │   ├── checkpoint.py
+│       │   ├── metrics.py
+│       │   └── evaluator.py
+│       │
+│       ├── identity/
+│       │   ├── identity_manager.py
+│       │   ├── creator.py
+│       │   └── personality.py
+│       │
+│       ├── memory/
+│       │   ├── database.py
+│       │   ├── memory_manager.py
+│       │   ├── short_term.py
+│       │   ├── long_term.py
+│       │   └── episodic.py
+│       │
+│       ├── perception/
+│       │   ├── environment.py
+│       │   ├── hardware.py
+│       │   └── resource_manager.py
+│       │
+│       ├── knowledge/
+│       │   ├── document_loader.py
+│       │   ├── indexer.py
+│       │   └── retriever.py
+│       │
+│       ├── datasets/
+│       │   ├── importer.py
+│       │   ├── cleaner.py
+│       │   └── validator.py
+│       │
+│       ├── plugins/
+│       │   ├── plugin_manager.py
+│       │   └── plugin_interface.py
+│       │
+│       ├── learning/
+│       │   ├── learning_manager.py
+│       │   ├── evaluation.py
+│       │   └── training_history.py
+│       │
+│       ├── evolution/
+│       │   ├── self_analyzer.py
+│       │   ├── code_generator.py
+│       │   ├── improvement_manager.py
+│       │   └── sandbox.py
+│       │
+│       ├── security/
+│       │   ├── permissions.py
+│       │   └── audit.py
+│       │
+│       └── interface/
+│           └── terminal.py
+│
+├── plugins/
+│   ├── search/
+│   ├── explorer/
+│   └── system_monitor/
+│
+├── datasets/
+│   ├── raw/
+│   ├── processed/
+│   ├── conversations/
+│   ├── general/
+│   ├── technical/
+│   └── manifests/
+│
+├── models/
+│   ├── checkpoints/
+│   ├── tokenizer/
+│   └── versions/
+│
+├── data/
+│   ├── memory/
+│   ├── knowledge/
+│   └── cache/
+│
+├── logs/
+├── backups/
+├── sandbox/
+├── tests/
+├── scripts/
+└── docs/
+
+Se permitirá reorganizar esta estructura cuando exista una justificación técnica, sin perder la modularidad.
+
+# 21. DOCUMENTACIÓN Y CONTROL DE VERSIONES
+
+Mantener documentación actualizada.
+
+Archivos obligatorios:
+
+- README.md.
+- ARCHITECTURE.md.
+- CHANGELOG.md.
+- TRAINING_GUIDE.md.
+- DATASETS_GUIDE.md.
+- MODULES_GUIDE.md.
+- SECURITY.md.
+- ROADMAP.md.
+
+Utilizar Git.
+
+Cada modificación importante deberá quedar registrada.
+
+Guardar los checkpoints de manera versionada.
+
+No reemplazar versiones anteriores de los pesos neuronales sin conservar una copia de seguridad.
+
+# 22. METODOLOGÍA DE DESARROLLO
+
+Trabaja como arquitecto de software, ingeniero de redes neuronales y desarrollador especializado en inteligencia artificial desde cero.
+
+Quiero que desarrolles el proyecto de manera progresiva.
+
+No generes todo el código en una sola respuesta.
+
+Para cada etapa deberás:
+
+1. Explicar el objetivo.
+2. Justificar la arquitectura escogida.
+3. Explicar las decisiones matemáticas cuando corresponda.
+4. Crear los archivos necesarios.
+5. Entregar el código completo de cada archivo.
+6. Indicar su ubicación.
+7. Explicar las dependencias.
+8. Proporcionar instrucciones de instalación.
+9. Ejecutar o proporcionar pruebas verificables.
+10. Analizar resultados.
+11. Documentar cambios.
+12. Comprobar compatibilidad con Python 3.14.
+
+No inventar resultados de ejecución.
+
+Cuando no puedas ejecutar una prueba, indicarlo expresamente.
+
+No declarar una funcionalidad terminada si no ha sido implementada.
+
+Evitar archivos innecesariamente grandes y responsabilidades mezcladas.
+
+No instalar dependencias pesadas sin justificación.
+
+Comprobar que las bibliotecas elegidas funcionan con Python 3.14 y Windows 10.
+
+El desarrollo debe priorizar la estabilidad y el consumo de recursos.
+
+# 23. PLAN DE DESARROLLO
+
+Desarrollar las siguientes fases en orden.
+
+## FASE 1 — FUNDACIÓN
+
+- Preparación del proyecto.
+- Configuración de Python.
+- Estructura de carpetas.
+- Archivos de configuración.
+- Identidad inicial.
+- Personalidad inicial.
+- Detección de hardware.
+- Interfaz de terminal.
+- Pruebas básicas.
+
+Resultado: LACIA puede iniciarse, presentarse y reconocer su entorno.
+
+## FASE 2 — PRIMER CEREBRO NEURONAL
+
+- Tokenizador inicial.
+- Vocabulario.
+- Inicialización aleatoria.
+- Operaciones matriciales.
+- Primera arquitectura neuronal.
+- Propagación hacia adelante.
+- Función de pérdida.
+- Retropropagación.
+- Optimizador.
+- Entrenamiento experimental.
+- Evaluación.
+
+Resultado: un modelo neuronal propio que aprende a partir de datos y cuyos pesos cambian durante el entrenamiento.
+
+## FASE 3 — TRANSFORMER PROPIO
+
+- Embeddings.
+- Positional Encoding.
+- Self-Attention.
+- Máscaras causales.
+- Multi-Head Attention.
+- Feed Forward.
+- Layer Normalization.
+- Conexiones residuales.
+- Decoder.
+- Generación de secuencias.
+
+Resultado: primera arquitectura Transformer desarrollada y entrenada por nosotros.
+
+## FASE 4 — CORPUS Y PREENTRENAMIENTO
+
+- Administrador de datasets.
+- Preparación de corpus.
+- Validación de datos.
+- Entrenamiento lingüístico.
+- Checkpoints.
+- Recuperación de sesiones.
+- Evaluación de pérdida.
+- Pruebas de generación.
+
+Resultado: primera versión del cerebro con aprendizaje lingüístico propio.
+
+## FASE 5 — PERSONALIDAD Y CONVERSACIÓN
+
+- Entrenamiento conversacional.
+- Identidad persistente.
+- Personalidad.
+- Contexto conversacional.
+- Gestión de turnos.
+- Evaluación de respuestas.
+
+Resultado: LACIA puede comenzar a mantener conversaciones sencillas.
+
+## FASE 6 — MEMORIA Y CONOCIMIENTO
+
+- SQLite.
+- Memoria de corto plazo.
+- Memoria de largo plazo.
+- Memoria episódica.
+- Base documental.
+- Recuperación de información.
+
+Resultado: LACIA puede recordar y recuperar información autorizada.
+
+## FASE 7 — SISTEMA DE MÓDULOS
+
+- Administrador de plugins.
+- Búsqueda web.
+- Exploración web.
+- Monitor del sistema.
+- Incorporación de herramientas externas.
+
+Resultado: LACIA adquiere nuevas capacidades mediante módulos.
+
+## FASE 8 — AUTOANÁLISIS Y EVOLUCIÓN
+
+- Análisis de código.
+- Generación de propuestas.
+- Entorno de pruebas.
+- Integración con Git.
+- Evaluación de modificaciones.
+- Entrenamiento de nuevas versiones.
+- Comparación de checkpoints.
+
+Resultado: LACIA puede proponer y verificar mejoras sin modificar arbitrariamente su núcleo.
+
+## FASE 9 — EXPANSIÓN
+
+- Interfaz gráfica.
+- Voz.
+- Avatar.
+- Nuevos corpus.
+- Arquitecturas neuronales superiores.
+- Optimización.
+- Nuevos módulos.
+
+Resultado: evolución progresiva hacia una asistente artificial local más completa.
+
+# 24. CRITERIOS DE CALIDAD
+
+Toda funcionalidad deberá contar con pruebas.
+
+El proyecto deberá mantener:
+
+- Código modular.
+- Código documentado.
+- Arquitectura extensible.
+- Registro de errores.
+- Seguridad.
+- Versionado.
+- Pruebas unitarias.
+- Pruebas de integración.
+- Evaluación de rendimiento.
+- Compatibilidad con el hardware inicial.
+
+Los resultados de entrenamiento deberán ser reproducibles dentro de las limitaciones del entorno.
+
+La evolución del modelo se medirá mediante métricas y conjuntos de evaluación independientes.
+
+Distinguir claramente entre:
+
+- Aprendizaje neuronal.
+- Recuperación documental.
+- Memoria persistente.
+- Configuración de personalidad.
+- Ejecución de herramientas.
+
+No presentar una recuperación de memoria como aprendizaje neuronal.
+
+# 25. OBJETIVO FINAL
+
+Construir una inteligencia artificial local denominada LACIA AI, con cerebro neuronal desarrollado y entrenado desde cero.
+
+LACIA deberá evolucionar desde una pequeña red neuronal inicial hacia arquitecturas más complejas, sin depender de modelos preentrenados.
+
+Su sistema final deberá disponer de:
+
+- Cerebro neuronal propio.
+- Tokenizador propio.
+- Entrenamiento propio.
+- Pesos neuronales propios.
+- Identidad persistente.
+- Personalidad configurable.
+- Memoria de largo plazo.
+- Sistema de conocimiento.
+- Percepción del entorno.
+- Búsqueda web.
+- Exploración autorizada.
+- Administrador de plugins.
+- Autoanálisis.
+- Propuestas de auto modificación.
+- Evaluación de nuevas arquitecturas.
+- Capacidad de continuar entrenando su cerebro.
+
+El proyecto deberá permitir que, en el futuro, cuando dispongamos de hardware superior, podamos ampliar el número de parámetros, entrenar arquitecturas más complejas e incorporar nuevas técnicas de aprendizaje.
+
+La inteligencia de LACIA deberá ser resultado de nuestro propio proceso de construcción y entrenamiento.
+
+---
+
+# INSTRUCCIÓN INICIAL DE EJECUCIÓN
+
+Comienza exclusivamente con la **FASE 1 — FUNDACIÓN**.
+
+Antes de escribir código:
+
+1. Analiza todos los requisitos.
+2. Define la arquitectura de la primera versión.
+3. Comprueba el entorno Python 3.14.
+4. Comprueba las características del hardware.
+5. Selecciona las dependencias mínimas.
+6. Diseña la estructura de carpetas.
+
+Después, desarrolla la primera versión funcional.
+
+No avances a la FASE 2 hasta que la FASE 1 esté implementada, documentada y probada.
+
+**REGLA FINAL:**
+
+No quiero una IA preconstruida a la que simplemente le cambiemos el nombre y la personalidad.
+
+Quiero que construyamos LACIA AI desde sus fundamentos matemáticos y computacionales, que inicialicemos sus redes neuronales, que preparemos sus datos y que entrenemos sus propios pesos.
+
+**Nosotros construiremos su cerebro. Nosotros prepararemos su aprendizaje. Nosotros desarrollaremos su arquitectura.**
+
+LACIA AI será nuestro proyecto de inteligencia artificial desde cero.

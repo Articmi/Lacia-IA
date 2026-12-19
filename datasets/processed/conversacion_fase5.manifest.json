@@ -1,0 +1,38 @@
+{
+  "pairs": 1879,
+  "characters": 327103,
+  "sha256": "345846dd83c1fadc63e8d8afc2f3cbfca737897667093d372b6ea26ac53687f5",
+  "file": "C:\\Users\\Orion\\Desktop\\Lacia\\datasets\\processed\\conversacion_fase5.txt",
+  "sources": [
+    {
+      "file": "C:\\Users\\Orion\\Desktop\\Lacia\\datasets\\conversations\\fase5.jsonl",
+      "pairs": 60,
+      "declared_sources": [
+        "conjunto propio"
+      ],
+      "licenses": [
+        "uso interno del proyecto"
+      ]
+    },
+    {
+      "file": "C:\\Users\\Orion\\Desktop\\Lacia\\datasets\\conversations\\oasst1_es_corto.jsonl",
+      "pairs": 713,
+      "declared_sources": [
+        "OpenAssistant/oasst1"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ]
+    },
+    {
+      "file": "C:\\Users\\Orion\\Desktop\\Lacia\\datasets\\conversations\\aya_es.jsonl",
+      "pairs": 1106,
+      "declared_sources": [
+        "CohereLabs/aya_collection"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ]
+    }
+  ]
+}

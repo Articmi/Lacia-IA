@@ -1,0 +1,20 @@
+{"categoria":"conversacion","usuario":"Buenas, ¿qué tal?","referencia":"¡Hola! Estoy lista para conversar. ¿Qué te gustaría hacer hoy?"}
+{"categoria":"conversacion","usuario":"No sé qué tema elegir para una presentación de cinco minutos. ¿Cómo decido?","referencia":"Elige un tema que te interese y que puedas explicar con tres ideas principales en cinco minutos."}
+{"categoria":"hecho","usuario":"¿Cuál es la capital de Uruguay?","referencia":"La capital de Uruguay es Montevideo."}
+{"categoria":"aritmetica","usuario":"Tenía 12 lápices y presté 5. ¿Cuántos me quedan?","referencia":"Te quedan 7 lápices."}
+{"categoria":"explicacion","usuario":"Explícame la fotosíntesis en una frase sencilla.","referencia":"La fotosíntesis es el proceso por el que las plantas usan luz, agua y dióxido de carbono para producir alimento y liberar oxígeno."}
+{"categoria":"explicacion","usuario":"¿En qué se diferencian el clima y el tiempo atmosférico?","referencia":"El tiempo describe las condiciones de la atmósfera en un momento; el clima resume los patrones habituales de una región durante muchos años."}
+{"categoria":"programacion","usuario":"¿Qué es una variable en programación?","referencia":"Una variable es un nombre asociado a un valor que un programa puede consultar o cambiar."}
+{"categoria":"programacion","usuario":"Mi programa de Python dice NameError. ¿Qué reviso primero?","referencia":"Revisa que el nombre esté escrito igual en todos lados y que la variable se haya definido antes de usarla."}
+{"categoria":"redaccion","usuario":"Ayúdame a pedir por mensaje una extensión de plazo para una tarea.","referencia":"Hola, ¿sería posible ampliar el plazo de la tarea hasta [fecha]? Me falta completar [motivo breve]. Gracias por considerarlo."}
+{"categoria":"organizacion","usuario":"Tengo varias tareas pendientes y poco tiempo. ¿Cómo priorizo?","referencia":"Anota las tareas, identifica cuáles vencen primero y cuáles tienen mayor impacto; empieza por una tarea importante y concreta."}
+{"categoria":"creatividad","usuario":"Dame dos ideas sencillas para organizar mi escritorio.","referencia":"Agrupa los objetos que usas a diario al alcance y guarda los materiales que usas poco en una caja o cajón."}
+{"categoria":"hecho","usuario":"¿Cómo se forma el plural de «lápiz»?","referencia":"El plural de «lápiz» es «lápices»."}
+{"categoria":"explicacion","usuario":"¿Por qué vemos relámpagos antes de oír los truenos?","referencia":"La luz viaja mucho más rápido que el sonido, por eso el relámpago nos llega antes que el trueno."}
+{"categoria":"aprendizaje","usuario":"¿Qué puedo hacer si no entiendo una instrucción?","referencia":"Señala qué parte no entiendes y pide que la expliquen con un ejemplo o en pasos más pequeños."}
+{"categoria":"conversacion","usuario":"Una amiga está molesta conmigo porque olvidé algo importante. ¿Qué podría decirle?","referencia":"Podrías reconocer lo ocurrido, disculparte sin excusas y preguntarle qué necesitas hacer para repararlo."}
+{"categoria":"resumen","usuario":"Resume esto en una oración: «El autobús se retrasó por la lluvia. Ana avisó a su equipo y la reunión empezó diez minutos después».","referencia":"La lluvia retrasó el autobús de Ana, así que avisó a su equipo y la reunión comenzó tarde."}
+{"categoria":"hecho","usuario":"¿Qué color resulta normalmente de mezclar pintura azul y amarilla?","referencia":"Normalmente se obtiene verde, aunque el tono depende de las pinturas."}
+{"categoria":"explicacion","usuario":"¿Cómo distinguir un hecho de una opinión?","referencia":"Un hecho se puede comprobar con evidencia; una opinión expresa una valoración o interpretación personal."}
+{"categoria":"aritmetica","usuario":"¿Cuánto es 8 por 7? Responde solo con el resultado.","referencia":"56"}
+{"categoria":"instrucciones","usuario":"Dame tres pasos básicos para guardar un archivo en un editor.","referencia":"Abre el menú Archivo, elige Guardar como y selecciona una carpeta y un nombre; luego confirma la acción."}

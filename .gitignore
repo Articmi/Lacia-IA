@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+logs/*.jsonl
+logs/*.log
+backups/*
+!backups/.gitkeep
+data/memory/*.db
+data/cache/*
+models/checkpoints/*
+!models/checkpoints/.gitkeep
+sandbox/*
+!sandbox/.gitkeep

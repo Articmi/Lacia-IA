@@ -1,0 +1,25 @@
+{
+  "detected_at": "2026-12-19T16:31:47+00:00",
+  "hardware": {
+    "os_name": "Windows",
+    "os_version": "10 (10.0.19045)",
+    "architecture": "AMD64",
+    "cpu_name": "Intel(R) Core(TM) i5-3470 CPU @ 3.20GHz",
+    "logical_cpus": 4,
+    "ram_total_mb": 7892,
+    "ram_available_mb": 1401,
+    "disk_total_gb": 446.5,
+    "disk_free_gb": 283.6,
+    "python_version": "3.14.11",
+    "gpu": "no determinada (deteccion de GPU pendiente)"
+  },
+  "profile": {
+    "name": "ligero",
+    "batch_size": 8,
+    "max_seq_len": 128,
+    "max_workers": 1,
+    "cache_mb": 64,
+    "threads": 3,
+    "below_minimum": false
+  }
+}
