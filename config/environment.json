@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-19T16:31:47+00:00",
+  "detected_at": "2026-12-19T18:14:27+00:00",
   "hardware": {
     "os_name": "Windows",
     "os_version": "10 (10.0.19045)",
@@ -7,9 +7,9 @@
     "cpu_name": "Intel(R) Core(TM) i5-3470 CPU @ 3.20GHz",
     "logical_cpus": 4,
     "ram_total_mb": 7892,
-    "ram_available_mb": 1401,
+    "ram_available_mb": 547,
     "disk_total_gb": 446.5,
-    "disk_free_gb": 283.6,
+    "disk_free_gb": 281.5,
     "python_version": "3.14.11",
     "gpu": "no determinada (deteccion de GPU pendiente)"
   },

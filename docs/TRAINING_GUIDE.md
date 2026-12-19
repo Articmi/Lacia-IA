@@ -28,6 +28,28 @@ El BPE propio reduce la cantidad de tokens de texto, pero su vocabulario no es c
 
 Usa nombres de corrida nuevos. El entrenamiento BPE no sustituye ni activa el respaldo neuronal existente; evalúa las respuestas antes de conectarlo.
 
+## Checkpoint PyTorch entrenado en Colab
+
+El modelo guardado como `best_model.pt` usa PyTorch y el formato ByteLevel de Hugging Face `tokenizers`; no es compatible con los checkpoints `.npz` ni con `BPETokenizer` de LACIA. Los archivos externos se conservan juntos en `models/external/colab_t4_pretrain_20261219/`. Para instalar las dependencias opcionales:
+
+    python -m pip install -e ".[pytorch]"
+
+En Colab, PyTorch suele estar preinstalado; si falta `tokenizers`, instala solo esa dependencia con `%pip install tokenizers`. Prueba la generación con:
+
+    python scripts/generate_pytorch.py --prompt "La inteligencia artificial es "
+
+El script reproduce la arquitectura usada en el entrenamiento y carga los pesos con `weights_only=True`. Este checkpoint fue preentrenado con texto general, no afinado para diálogo; úsalo para inspeccionar continuaciones de texto, no actives el respaldo conversacional con él todavía. El corpus puede reutilizarse como entrada de otro entrenamiento, pero el motor NumPy de LACIA no aprovechará la GPU.
+
+Para afinarlo con los pares conversacionales disponibles en este PC, desde la raíz del proyecto:
+
+    python scripts/train_pytorch_conversation.py --run-name pytorch_sft_v1 --steps 300 --batch-size 2 --seq-len 128 --threads 2 --device cpu
+
+El script mantiene el checkpoint base, reserva el 15% de los pares para validación, limita Aya al 25% y calcula la pérdida solo sobre las respuestas. Las 20 preguntas de `eval_fase5.jsonl` no se usan para entrenar; sus pérdidas se comparan antes y después, y se guardan cinco generaciones cualitativas. El mejor resultado queda en `models/checkpoints/pytorch_sft_v1/best_model.pt`; no se activa automáticamente en el chat.
+
+Prueba el checkpoint afinado con:
+
+    python scripts/generate_pytorch.py --checkpoint models/checkpoints/pytorch_sft_v1/best_model.pt --tokenizer models/checkpoints/pytorch_sft_v1/tokenizer_bpe.json --prompt "¿Qué puedes hacer?" --device cpu
+
 El entrenador supervisado separa pares completos para validación, calcula la pérdida solo sobre la respuesta e incluye EOS para finalizar la generación. Extiende la codificación posicional de 64 a 128 sin cambiar los pesos aprendidos. El respaldo neural debe mantenerse desactivado hasta que la evaluación muestre respuestas coherentes.
 
 Por defecto, `train_conversation.py` limita Aya al 25% de los pares mediante una muestra reproducible; OASST1 y los datos propios no se reducen. Usa `--max-aya-share 1` para desactivar el límite. El conjunto `datasets/conversations/eval_fase5.jsonl` queda fuera del entrenamiento y compara referencia y generación; revísalo con personas, no como una métrica semántica automática.

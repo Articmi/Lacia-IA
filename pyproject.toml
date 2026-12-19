@@ -5,5 +5,8 @@ description = "LACIA AI - inteligencia artificial modular desarrollada desde cer
 requires-python = ">=3.11"
 dependencies = ["numpy>=2.0"]
 
+[project.optional-dependencies]
+pytorch = ["torch>=2.0", "tokenizers>=0.13,<1.0"]
+
 [tool.setuptools.packages.find]
 where = ["src"]
